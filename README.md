@@ -162,7 +162,7 @@ Complete this after the lab, in your own words, in the report.
 
 Replace this section with a short bio in your own words if you want a different tone. Keep the links current.
 
-Mosa Mofokeng is a junior Cyber Security Analyst in Cape Town, South Africa. She holds ISC2 CC and Microsoft SC-200. This repository is one of six portfolio labs she is building to show practical detection and response work.
+Mosa Mofokeng is a junior Cyber Security Analyst in Cape Town, South Africa. He holds ISC2 CC and Microsoft SC-200. This repository is one of six portfolio labs he is building to show practical detection and response work.
 
 * LinkedIn: add your profile URL here
 * GitHub: [github.com/Sasa021](https://github.com/Sasa021)
